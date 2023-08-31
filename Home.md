@@ -72,3 +72,4 @@ Welcome to the Lotus wiki!
 - <py></py>
 ### Compiler Suggestions
 - register
+- insert
