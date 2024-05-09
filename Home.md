@@ -1,75 +1,39 @@
-Welcome to the Lotus wiki!
+# Welcome to the official wiki for the Lotus programming language!
+> GitHub Version
+***
+## This wiki is an extensive guide, see the table of contents.
+- ## Your first program
+1. ### "Hello World!"
+2. ### Calculator
+3. ### Clock
 
-## Lotus keywords:
+- ## Language Syntax
+> _Touches the basic fascilities of Lotus._
+1. ### The main function
+2. ### Variables
+3. ### Strings
+4. ### Branching-statements
+5. ### Loops
+6. ### Functions
+7. ### Structures
+8. ### Classes
+9. ### Dynamic Memory Allocation
+10. ### Scopes
+11. ### Concurrency
 
-### Preprocessor Directives
-- use
-- seize
-- banish
-- force
-- def
-- if
-- ifdef
-- ifndef
-- elif
-- endif
-### Operators
-- +
-- -
-- *
-- /
-- ++
-- --
-- **
-- _/
-- +=
-- -=
-- *=
-- /=
-- &
-- &&
-- |
-- ||
-- ==
-- ===
-- <
-- >
-- <=
-- >=
-- <==
-- >==
-- !
-- !=
-### Declarations
-- fn
-- struct
-- class
-- namespace
-### Types
-- i (2, 4, 8, 16, 32, 64, 128)
-- si (2, 4, 8, 16, 32, 64, 128)
-- ui (2, 4, 8, 16, 32, 64, 128)
-- f (2, 4, 8, 16, 32, 64, 128)
-- sf (2, 4, 8, 16, 32, 64, 128)
-- uf (2, 4, 8, 16, 32, 64, 128)
-- char (ascii)
-- UTF_8 (UTF-8)
-- bool
-### Attributes
-- public
-- static
-- async
-- const
-- explicit
-### Casting
-- (**_type_**)
-- static_cast
-- dynamic_cast
-### Language tags
-- <c></c>
-- <c++></c++>
-- <java></java>
-- <py></py>
-### Compiler Suggestions
-- register
-- insert
+- ## Standard Library
+> _Covers the standard library and its correct usage._
+1. ### io
+2. ### system
+3. ### file
+4. ### time
+5. ### async
+6. ### vector
+7. ### math
+8. ### network
+9. ### socket
+
+- ## Principles
+> _How to write good Lotus code._
+- ### Program structure
+- ### Code organization
